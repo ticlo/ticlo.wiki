@@ -5,14 +5,14 @@ End of 2019
 ## Main Projects
 
 * Ticlo Core
+* Ticlo UI
+  * use ticlo model to drive react component
 * Ticlo Editor
-  * edit in browser ticlo directly, via popup html window
+  * edit browser side ticlo directly ( logic ticlo or ticlo UI), via popup html window
     * load ticlo src from ticlo server
     * load ticlo src from browser storage
     * load ticlo src from gist (TBD)
   * edit server side ticlo
-* Ticlo UI
-  * use ticlo model to drive react component
 * Ticlo Server (on HAPI)
   * server side ticlo
   * service to save load Ticlo UI projects
